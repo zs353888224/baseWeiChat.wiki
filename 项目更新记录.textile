@@ -16,10 +16,10 @@ redis集群客户端；（单点session绑定已实现）
     开发语言：java；
     项目构建：gradle；
     框架：terasoluna，以此为基础的springMVC，mybatis，security；
-    这是一个微信公众号服务的开发
+    这是一个微信公众号服务的开发框架
 
 二，已整合的功能
     基于security的登录验证功能。（普通的登录验证，非微信）
     基于redis缓存的session。
     redis客户端完成，完全用于对象的操作。暂时不支持设置有效时间。
-
+    微信接入基础组件完成
